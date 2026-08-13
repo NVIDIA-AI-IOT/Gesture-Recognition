@@ -264,7 +264,7 @@ if __name__ == '__main__':
 				temp_xs[idx][iter_num - 1] = x_dists[idx]
 				temp_ys[idx][iter_num - 1] = y_dists[idx]
 				temp_scores[idx][iter_num - 1] = scores[idx]
-				if iter_num < i:
+				if iter_num < num_frames:
 					x_diffs = np.concatenate(
 						(x_diffs, np.zeros((1, NUM_JOINTS))))
 					y_diffs = np.concatenate(
